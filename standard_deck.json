@@ -1,0 +1,372 @@
+{
+  "expansion": {
+    "id": "standard_deck",
+    "name": "Standard 52-Card Deck",
+    "cards": [
+      {
+        "name": "Ace_of_Clubs",
+        "displayName": "Ace of Clubs",
+        "suit": "Clubs",
+        "rank": "Ace",
+        "card": "Ace of Clubs"
+      },
+      {
+        "name": "2_of_Clubs",
+        "displayName": "2 of Clubs",
+        "suit": "Clubs",
+        "rank": "2",
+        "card": "2 of Clubs"
+      },
+      {
+        "name": "3_of_Clubs",
+        "displayName": "3 of Clubs",
+        "suit": "Clubs",
+        "rank": "3",
+        "card": "3 of Clubs"
+      },
+      {
+        "name": "4_of_Clubs",
+        "displayName": "4 of Clubs",
+        "suit": "Clubs",
+        "rank": "4",
+        "card": "4 of Clubs"
+      },
+      {
+        "name": "5_of_Clubs",
+        "displayName": "5 of Clubs",
+        "suit": "Clubs",
+        "rank": "5",
+        "card": "5 of Clubs"
+      },
+      {
+        "name": "6_of_Clubs",
+        "displayName": "6 of Clubs",
+        "suit": "Clubs",
+        "rank": "6",
+        "card": "6 of Clubs"
+      },
+      {
+        "name": "7_of_Clubs",
+        "displayName": "7 of Clubs",
+        "suit": "Clubs",
+        "rank": "7",
+        "card": "7 of Clubs"
+      },
+      {
+        "name": "8_of_Clubs",
+        "displayName": "8 of Clubs",
+        "suit": "Clubs",
+        "rank": "8",
+        "card": "8 of Clubs"
+      },
+      {
+        "name": "9_of_Clubs",
+        "displayName": "9 of Clubs",
+        "suit": "Clubs",
+        "rank": "9",
+        "card": "9 of Clubs"
+      },
+      {
+        "name": "10_of_Clubs",
+        "displayName": "10 of Clubs",
+        "suit": "Clubs",
+        "rank": "10",
+        "card": "10 of Clubs"
+      },
+      {
+        "name": "Jack_of_Clubs",
+        "displayName": "Jack of Clubs",
+        "suit": "Clubs",
+        "rank": "Jack",
+        "card": "Jack of Clubs"
+      },
+      {
+        "name": "Queen_of_Clubs",
+        "displayName": "Queen of Clubs",
+        "suit": "Clubs",
+        "rank": "Queen",
+        "card": "Queen of Clubs"
+      },
+      {
+        "name": "King_of_Clubs",
+        "displayName": "King of Clubs",
+        "suit": "Clubs",
+        "rank": "King",
+        "card": "King of Clubs"
+      },
+      {
+        "name": "Ace_of_Diamonds",
+        "displayName": "Ace of Diamonds",
+        "suit": "Diamonds",
+        "rank": "Ace",
+        "card": "Ace of Diamonds"
+      },
+      {
+        "name": "2_of_Diamonds",
+        "displayName": "2 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "2",
+        "card": "2 of Diamonds"
+      },
+      {
+        "name": "3_of_Diamonds",
+        "displayName": "3 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "3",
+        "card": "3 of Diamonds"
+      },
+      {
+        "name": "4_of_Diamonds",
+        "displayName": "4 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "4",
+        "card": "4 of Diamonds"
+      },
+      {
+        "name": "5_of_Diamonds",
+        "displayName": "5 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "5",
+        "card": "5 of Diamonds"
+      },
+      {
+        "name": "6_of_Diamonds",
+        "displayName": "6 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "6",
+        "card": "6 of Diamonds"
+      },
+      {
+        "name": "7_of_Diamonds",
+        "displayName": "7 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "7",
+        "card": "7 of Diamonds"
+      },
+      {
+        "name": "8_of_Diamonds",
+        "displayName": "8 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "8",
+        "card": "8 of Diamonds"
+      },
+      {
+        "name": "9_of_Diamonds",
+        "displayName": "9 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "9",
+        "card": "9 of Diamonds"
+      },
+      {
+        "name": "10_of_Diamonds",
+        "displayName": "10 of Diamonds",
+        "suit": "Diamonds",
+        "rank": "10",
+        "card": "10 of Diamonds"
+      },
+      {
+        "name": "Jack_of_Diamonds",
+        "displayName": "Jack of Diamonds",
+        "suit": "Diamonds",
+        "rank": "Jack",
+        "card": "Jack of Diamonds"
+      },
+      {
+        "name": "Queen_of_Diamonds",
+        "displayName": "Queen of Diamonds",
+        "suit": "Diamonds",
+        "rank": "Queen",
+        "card": "Queen of Diamonds"
+      },
+      {
+        "name": "King_of_Diamonds",
+        "displayName": "King of Diamonds",
+        "suit": "Diamonds",
+        "rank": "King",
+        "card": "King of Diamonds"
+      },
+      {
+        "name": "Ace_of_Hearts",
+        "displayName": "Ace of Hearts",
+        "suit": "Hearts",
+        "rank": "Ace",
+        "card": "Ace of Hearts"
+      },
+      {
+        "name": "2_of_Hearts",
+        "displayName": "2 of Hearts",
+        "suit": "Hearts",
+        "rank": "2",
+        "card": "2 of Hearts"
+      },
+      {
+        "name": "3_of_Hearts",
+        "displayName": "3 of Hearts",
+        "suit": "Hearts",
+        "rank": "3",
+        "card": "3 of Hearts"
+      },
+      {
+        "name": "4_of_Hearts",
+        "displayName": "4 of Hearts",
+        "suit": "Hearts",
+        "rank": "4",
+        "card": "4 of Hearts"
+      },
+      {
+        "name": "5_of_Hearts",
+        "displayName": "5 of Hearts",
+        "suit": "Hearts",
+        "rank": "5",
+        "card": "5 of Hearts"
+      },
+      {
+        "name": "6_of_Hearts",
+        "displayName": "6 of Hearts",
+        "suit": "Hearts",
+        "rank": "6",
+        "card": "6 of Hearts"
+      },
+      {
+        "name": "7_of_Hearts",
+        "displayName": "7 of Hearts",
+        "suit": "Hearts",
+        "rank": "7",
+        "card": "7 of Hearts"
+      },
+      {
+        "name": "8_of_Hearts",
+        "displayName": "8 of Hearts",
+        "suit": "Hearts",
+        "rank": "8",
+        "card": "8 of Hearts"
+      },
+      {
+        "name": "9_of_Hearts",
+        "displayName": "9 of Hearts",
+        "suit": "Hearts",
+        "rank": "9",
+        "card": "9 of Hearts"
+      },
+      {
+        "name": "10_of_Hearts",
+        "displayName": "10 of Hearts",
+        "suit": "Hearts",
+        "rank": "10",
+        "card": "10 of Hearts"
+      },
+      {
+        "name": "Jack_of_Hearts",
+        "displayName": "Jack of Hearts",
+        "suit": "Hearts",
+        "rank": "Jack",
+        "card": "Jack of Hearts"
+      },
+      {
+        "name": "Queen_of_Hearts",
+        "displayName": "Queen of Hearts",
+        "suit": "Hearts",
+        "rank": "Queen",
+        "card": "Queen of Hearts"
+      },
+      {
+        "name": "King_of_Hearts",
+        "displayName": "King of Hearts",
+        "suit": "Hearts",
+        "rank": "King",
+        "card": "King of Hearts"
+      },
+      {
+        "name": "Ace_of_Spades",
+        "displayName": "Ace of Spades",
+        "suit": "Spades",
+        "rank": "Ace",
+        "card": "Ace of Spades"
+      },
+      {
+        "name": "2_of_Spades",
+        "displayName": "2 of Spades",
+        "suit": "Spades",
+        "rank": "2",
+        "card": "2 of Spades"
+      },
+      {
+        "name": "3_of_Spades",
+        "displayName": "3 of Spades",
+        "suit": "Spades",
+        "rank": "3",
+        "card": "3 of Spades"
+      },
+      {
+        "name": "4_of_Spades",
+        "displayName": "4 of Spades",
+        "suit": "Spades",
+        "rank": "4",
+        "card": "4 of Spades"
+      },
+      {
+        "name": "5_of_Spades",
+        "displayName": "5 of Spades",
+        "suit": "Spades",
+        "rank": "5",
+        "card": "5 of Spades"
+      },
+      {
+        "name": "6_of_Spades",
+        "displayName": "6 of Spades",
+        "suit": "Spades",
+        "rank": "6",
+        "card": "6 of Spades"
+      },
+      {
+        "name": "7_of_Spades",
+        "displayName": "7 of Spades",
+        "suit": "Spades",
+        "rank": "7",
+        "card": "7 of Spades"
+      },
+      {
+        "name": "8_of_Spades",
+        "displayName": "8 of Spades",
+        "suit": "Spades",
+        "rank": "8",
+        "card": "8 of Spades"
+      },
+      {
+        "name": "9_of_Spades",
+        "displayName": "9 of Spades",
+        "suit": "Spades",
+        "rank": "9",
+        "card": "9 of Spades"
+      },
+      {
+        "name": "10_of_Spades",
+        "displayName": "10 of Spades",
+        "suit": "Spades",
+        "rank": "10",
+        "card": "10 of Spades"
+      },
+      {
+        "name": "Jack_of_Spades",
+        "displayName": "Jack of Spades",
+        "suit": "Spades",
+        "rank": "Jack",
+        "card": "Jack of Spades"
+      },
+      {
+        "name": "Queen_of_Spades",
+        "displayName": "Queen of Spades",
+        "suit": "Spades",
+        "rank": "Queen",
+        "card": "Queen of Spades"
+      },
+      {
+        "name": "King_of_Spades",
+        "displayName": "King of Spades",
+        "suit": "Spades",
+        "rank": "King",
+        "card": "King of Spades"
+      }
+    ]
+  }
+}

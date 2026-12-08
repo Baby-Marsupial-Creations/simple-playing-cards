@@ -1,0 +1,310 @@
+{
+  "id": "simple-playing-cards",
+  "name": "Simple Playing Cards",
+  "published": true,
+  "iconData": "game-icons/simple-playing-cards.png",
+  "elementTypes": {
+    "cards": {
+      "id": "cards",
+      "name": "Card",
+      "pluralName": "Cards",
+      "isRequired": true,
+      "properties": [
+        "suit",
+        "rank",
+        "card"
+      ]
+    }
+  },
+  "rules": {
+    "playerCountRules": {
+      "1": {
+        "elementCounts": {
+          "cards": 1
+        }
+      }
+    },
+    "requiredElementTypes": [
+      "cards"
+    ]
+  },
+  "uiSchema": {
+    "sections": [
+      {
+        "id": "cards",
+        "displayName": "Card",
+        "icon": "style",
+        "priority": 1,
+        "showWhenEmpty": true,
+        "subtitle": "One card from the deck",
+        "availableFilters": [
+          {
+            "id": "suit_filter",
+            "displayName": "Suit",
+            "fieldName": "suit",
+            "type": "dropdown",
+            "showAll": true
+          }
+        ],
+        "displayConfig": {
+          "iconField": "card",
+          "iconMappings": {
+            "Ace of Clubs": {
+              "iconData": "cards/ace_of_clubs.png",
+              "type": "asset"
+            },
+            "2 of Clubs": {
+              "iconData": "cards/2_of_clubs.png",
+              "type": "asset"
+            },
+            "3 of Clubs": {
+              "iconData": "cards/3_of_clubs.png",
+              "type": "asset"
+            },
+            "4 of Clubs": {
+              "iconData": "cards/4_of_clubs.png",
+              "type": "asset"
+            },
+            "5 of Clubs": {
+              "iconData": "cards/5_of_clubs.png",
+              "type": "asset"
+            },
+            "6 of Clubs": {
+              "iconData": "cards/6_of_clubs.png",
+              "type": "asset"
+            },
+            "7 of Clubs": {
+              "iconData": "cards/7_of_clubs.png",
+              "type": "asset"
+            },
+            "8 of Clubs": {
+              "iconData": "cards/8_of_clubs.png",
+              "type": "asset"
+            },
+            "9 of Clubs": {
+              "iconData": "cards/9_of_clubs.png",
+              "type": "asset"
+            },
+            "10 of Clubs": {
+              "iconData": "cards/10_of_clubs.png",
+              "type": "asset"
+            },
+            "Jack of Clubs": {
+              "iconData": "cards/jack_of_clubs.png",
+              "type": "asset"
+            },
+            "Queen of Clubs": {
+              "iconData": "cards/queen_of_clubs.png",
+              "type": "asset"
+            },
+            "King of Clubs": {
+              "iconData": "cards/king_of_clubs.png",
+              "type": "asset"
+            },
+            "Ace of Diamonds": {
+              "iconData": "cards/ace_of_diamonds.png",
+              "type": "asset"
+            },
+            "2 of Diamonds": {
+              "iconData": "cards/2_of_diamonds.png",
+              "type": "asset"
+            },
+            "3 of Diamonds": {
+              "iconData": "cards/3_of_diamonds.png",
+              "type": "asset"
+            },
+            "4 of Diamonds": {
+              "iconData": "cards/4_of_diamonds.png",
+              "type": "asset"
+            },
+            "5 of Diamonds": {
+              "iconData": "cards/5_of_diamonds.png",
+              "type": "asset"
+            },
+            "6 of Diamonds": {
+              "iconData": "cards/6_of_diamonds.png",
+              "type": "asset"
+            },
+            "7 of Diamonds": {
+              "iconData": "cards/7_of_diamonds.png",
+              "type": "asset"
+            },
+            "8 of Diamonds": {
+              "iconData": "cards/8_of_diamonds.png",
+              "type": "asset"
+            },
+            "9 of Diamonds": {
+              "iconData": "cards/9_of_diamonds.png",
+              "type": "asset"
+            },
+            "10 of Diamonds": {
+              "iconData": "cards/10_of_diamonds.png",
+              "type": "asset"
+            },
+            "Jack of Diamonds": {
+              "iconData": "cards/jack_of_diamonds.png",
+              "type": "asset"
+            },
+            "Queen of Diamonds": {
+              "iconData": "cards/queen_of_diamonds.png",
+              "type": "asset"
+            },
+            "King of Diamonds": {
+              "iconData": "cards/king_of_diamonds.png",
+              "type": "asset"
+            },
+            "Ace of Hearts": {
+              "iconData": "cards/ace_of_hearts.png",
+              "type": "asset"
+            },
+            "2 of Hearts": {
+              "iconData": "cards/2_of_hearts.png",
+              "type": "asset"
+            },
+            "3 of Hearts": {
+              "iconData": "cards/3_of_hearts.png",
+              "type": "asset"
+            },
+            "4 of Hearts": {
+              "iconData": "cards/4_of_hearts.png",
+              "type": "asset"
+            },
+            "5 of Hearts": {
+              "iconData": "cards/5_of_hearts.png",
+              "type": "asset"
+            },
+            "6 of Hearts": {
+              "iconData": "cards/6_of_hearts.png",
+              "type": "asset"
+            },
+            "7 of Hearts": {
+              "iconData": "cards/7_of_hearts.png",
+              "type": "asset"
+            },
+            "8 of Hearts": {
+              "iconData": "cards/8_of_hearts.png",
+              "type": "asset"
+            },
+            "9 of Hearts": {
+              "iconData": "cards/9_of_hearts.png",
+              "type": "asset"
+            },
+            "10 of Hearts": {
+              "iconData": "cards/10_of_hearts.png",
+              "type": "asset"
+            },
+            "Jack of Hearts": {
+              "iconData": "cards/jack_of_hearts.png",
+              "type": "asset"
+            },
+            "Queen of Hearts": {
+              "iconData": "cards/queen_of_hearts.png",
+              "type": "asset"
+            },
+            "King of Hearts": {
+              "iconData": "cards/king_of_hearts.png",
+              "type": "asset"
+            },
+            "Ace of Spades": {
+              "iconData": "cards/ace_of_spades.png",
+              "type": "asset"
+            },
+            "2 of Spades": {
+              "iconData": "cards/2_of_spades.png",
+              "type": "asset"
+            },
+            "3 of Spades": {
+              "iconData": "cards/3_of_spades.png",
+              "type": "asset"
+            },
+            "4 of Spades": {
+              "iconData": "cards/4_of_spades.png",
+              "type": "asset"
+            },
+            "5 of Spades": {
+              "iconData": "cards/5_of_spades.png",
+              "type": "asset"
+            },
+            "6 of Spades": {
+              "iconData": "cards/6_of_spades.png",
+              "type": "asset"
+            },
+            "7 of Spades": {
+              "iconData": "cards/7_of_spades.png",
+              "type": "asset"
+            },
+            "8 of Spades": {
+              "iconData": "cards/8_of_spades.png",
+              "type": "asset"
+            },
+            "9 of Spades": {
+              "iconData": "cards/9_of_spades.png",
+              "type": "asset"
+            },
+            "10 of Spades": {
+              "iconData": "cards/10_of_spades.png",
+              "type": "asset"
+            },
+            "Jack of Spades": {
+              "iconData": "cards/jack_of_spades.png",
+              "type": "asset"
+            },
+            "Queen of Spades": {
+              "iconData": "cards/queen_of_spades.png",
+              "type": "asset"
+            },
+            "King of Spades": {
+              "iconData": "cards/king_of_spades.png",
+              "type": "asset"
+            }
+          },
+          "tagConfigs": [
+            {
+              "fieldName": "suit",
+              "displayName": "Suit",
+              "style": "chip",
+              "colorMappings": {
+                "Clubs": "#212121",
+                "Diamonds": "#D32F2F",
+                "Hearts": "#D32F2F",
+                "Spades": "#212121"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "customFilterPanels": [
+      {
+        "id": "suits_panel",
+        "displayName": "Suits",
+        "elementTypeId": "cards",
+        "groupByField": "suit",
+        "icon": "filter_list",
+        "showIcons": false,
+        "allowBulkToggle": true,
+        "showSearch": false,
+        "subtitle": "Choose which suits can be drawn"
+      }
+    ],
+    "gameSpecificSections": [
+      {
+        "id": "credits",
+        "displayName": "Credits",
+        "type": "text",
+        "content": "Card art from Vector Playing Cards by Byron Knoll, public domain, as converted to PNG by Howard Yeh's playing-cards-assets project (MIT licence).",
+        "position": "footer"
+      }
+    ],
+    "customLabels": {
+      "assembleButton": "DRAW"
+    },
+    "layoutOptions": {
+      "showItemExpansions": false,
+      "sectionStyle": "card",
+      "showSectionIcons": true,
+      "compactMode": false
+    }
+  },
+  "description": "Draws one card from a standard 52-card deck, with a filter to limit the draw to chosen suits."
+}
