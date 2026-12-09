@@ -271,7 +271,8 @@
               }
             }
           ]
-        }
+        },
+        "showGroupIcon": true
       }
     ],
     "customFilterPanels": [
@@ -292,7 +293,7 @@
         "id": "credits",
         "displayName": "Credits",
         "type": "text",
-        "content": "Card art from Vector Playing Cards by Byron Knoll, public domain, as converted to PNG by Howard Yeh's playing-cards-assets project (MIT licence).",
+        "content": "Card art: English pattern playing cards by Dmitry Fomin, from Wikimedia Commons, dedicated to the public domain under CC0 1.0.",
         "position": "footer"
       }
     ],
