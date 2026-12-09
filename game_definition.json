@@ -294,7 +294,8 @@
         "displayName": "Credits",
         "type": "text",
         "content": "Card art: English pattern playing cards by Dmitry Fomin, from Wikimedia Commons, dedicated to the public domain under CC0 1.0.",
-        "position": "footer"
+        "position": "footer",
+        "subtitle": "Card art: English pattern playing cards by Dmitry Fomin, from Wikimedia Commons, dedicated to the public domain under CC0 1.0."
       }
     ],
     "customLabels": {
